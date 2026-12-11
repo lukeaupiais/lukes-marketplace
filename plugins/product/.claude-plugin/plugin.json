@@ -1,0 +1,9 @@
+{
+  "name": "product",
+  "version": "0.1.0",
+  "description": "Product workflows: simulate real users walking through your app and turn their reactions into ranked fixes",
+  "author": { "name": "Luke Aupiais", "url": "https://github.com/lukeaupiais" },
+  "repository": "https://github.com/lukeaupiais/lukes-marketplace",
+  "license": "MIT",
+  "keywords": ["product", "ux", "user-journey", "personas", "research"]
+}

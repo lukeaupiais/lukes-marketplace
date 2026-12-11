@@ -1,0 +1,9 @@
+{
+  "name": "develop",
+  "version": "0.1.0",
+  "description": "Engineering workflows: take a change from request to a reviewed, verified pull request",
+  "author": { "name": "Luke Aupiais", "url": "https://github.com/lukeaupiais" },
+  "repository": "https://github.com/lukeaupiais/lukes-marketplace",
+  "license": "MIT",
+  "keywords": ["development", "workflow", "pull-request", "testing"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "lukes-marketplace",
+  "description": "Luke's marketplace: Claude Code plugins for building and shaping products",
+  "owner": {
+    "name": "Luke Aupiais",
+    "url": "https://github.com/lukeaupiais"
+  },
+  "plugins": [
+    {
+      "name": "develop",
+      "source": "./plugins/develop",
+      "description": "Engineering workflows: take a change from request to a reviewed, verified pull request",
+      "category": "development"
+    },
+    {
+      "name": "product",
+      "source": "./plugins/product",
+      "description": "Product workflows: simulate real users walking through your app and turn their reactions into ranked fixes",
+      "category": "productivity"
+    }
+  ]
+}
